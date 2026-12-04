@@ -812,3 +812,6 @@ History Training time summary displays total hours, minutes and seconds for the 
 
 ### v88.5
 Body measurement history shows the latest five records by default, with Show more / Show less. Existing measurement editing and deletion retained.
+
+### v88.6 — History calendar fit
+- Constrain all seven calendar columns and date buttons to the available card width; remove inherited button margins and native sizing. Existing data and assets unchanged.

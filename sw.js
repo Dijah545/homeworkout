@@ -1,10 +1,10 @@
 
-const CACHE="home-workout-v88-5-body-history";
+const CACHE="home-workout-v88-6-calendar-fit";
 const CORE=[
   "./",
   "./index.html",
-  "./styles.css?v=88.5",
-  "./app.js?v=88.5",
+  "./styles.css?v=88.6",
+  "./app.js?v=88.6",
   "./manifest.json",
   "./assets/home-workout-brand.png",
   "./assets/icon-192.png",
